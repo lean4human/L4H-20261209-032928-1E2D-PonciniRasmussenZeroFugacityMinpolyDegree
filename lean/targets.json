@@ -24,6 +24,30 @@
           "value": "最小多项式的次数等于首个多项式关系出现前主哈密顿量的线性无关幂数。它决定了表示子代数 $\\mathbb C[h_0]$ 中的元素所需的系数个数，包括属于该子代数的转移算子。"
         }
       },
+      "review": {
+        "boundary_cases": "The quantifier includes n = 2. At that size the sole generator is nonzero in the diagram basis and has square zero, so the degree is 2. The authors compute 2, 3, 6, 9, 18, 27 for n = 2 through 7.",
+        "correspondence": {
+          "conclusion": "The minimal polynomial is taken over ℂ at the element in the full algebra. Its natural degree is cast to ℚ and equated to (3^⌊(n+1)/2⌋ + (−1)^n 3^⌊(n−1)/2⌋)/2. Natural division supplies both floors and rational division supplies the final half.",
+          "correspondence": "The English and Chinese statements have the same conditions and degree formula. The source presentation gives an algebra isomorphism matching each generator and the negative sum. Injective algebra maps preserve minimal polynomials, so the choice of presentation preserves the degree.",
+          "definitions": "The quotient of the free complex algebra on Fin (n − 1) specializes the source presentation to β = 0, with square-zero generators, adjacent triple reduction in both orientations, and distant commutation. The Hamiltonian is the negative sum of their quotient classes.",
+          "hypotheses": "All integers n ≥ 2 are exactly the natural numbers satisfying 2 ≤ n. The scalar field is ℂ and the loop parameter is β = 0.",
+          "reviewer": "site-review-w1zQhuJgvhnyLSSG_Ax0cWnJpIQT1mULIFAU3uXblrU",
+          "scope": "This is the universal degree formula for the first principal Hamiltonian at zero loop fugacity. Conjecture 4.15 concerns spectra of both principal Hamiltonians at indeterminate fugacity. Conjecture B.2 concerns the leading terms for the second Hamiltonian. The 2022 preprint gives the earliest version verified in this review.",
+          "source_statement": "Xavier Poncini and Jørgen Rasmussen, Integrability of planar-algebraic models, arXiv:2206.14462v2, Appendix B.1, Conjecture B.1, equation (B.13), p. 37. The same assertion appeared in arXiv:2206.14462v1 on 29 June 2022 as Conjecture A.1, equation (A.13), p. 36. The published J. Stat. Mech. (2023) 073101 paper states it as Conjecture B.1, equation (B.13), on printed p. 45. https://arxiv.org/html/2206.14462v2#A2.Thmthm1"
+        },
+        "dependencies": "The frozen target uses Mathlib free algebras, ring congruences and minimal polynomials. The source presentation (4.5)–(4.8) identifies the quotient with the full diagram algebra as a complex algebra, carrying each generator to the corresponding cup–cap diagram.",
+        "domains": "All integers n ≥ 2 are exactly the natural numbers satisfying 2 ≤ n. The scalar field is ℂ and the loop parameter is β = 0.",
+        "evidence": {
+          "audit_sha256": "3b3f739dee3fd435dff289efd2d5a65aabe8355a91fe681cdb402670bc95a77a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "826a5af5eb33b93172ce4aba67df7005a87daf535f3ce2e4b53d6af0ff6598a1"
+        },
+        "nonvacuity": "At every allowed n, the identity diagram is a nonzero basis element. The full diagram algebra is finite-dimensional and unital, so its Hamiltonian is integral and has a monic minimal polynomial of positive degree.",
+        "preparer": "site-publication-d200c95b85be66ccbca3b01d8ff59e7ef2b38368",
+        "reviewer": "site-review-w1zQhuJgvhnyLSSG_Ax0cWnJpIQT1mULIFAU3uXblrU",
+        "source_sha256": "56dab1b3f9103161fa64a35be08106091732cdd8f6c59c74006c02ecf2b3dfe3",
+        "target_digest": "9f0d5ba4e681c64c5e3a1a7b6368ae074ecc1c35c1e0f7a795b18075cf264a9f"
+      },
       "source": {
         "authors": [
           "Xavier Poncini",
@@ -35,7 +59,7 @@
         "revision": "d200c95b85be66ccbca3b01d8ff59e7ef2b38368",
         "sha256": "56dab1b3f9103161fa64a35be08106091732cdd8f6c59c74006c02ecf2b3dfe3"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9f0d5ba4e681c64c5e3a1a7b6368ae074ecc1c35c1e0f7a795b18075cf264a9f"
     }
   }
