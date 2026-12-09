@@ -9,5 +9,34 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-032928-1E2D-PonciniRasmussenZeroFugacityMinpolyDegree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge 2$, let $\\ell^{(n)}_{0,0}$ be the degree of the minimal polynomial over $\\mathbb C$ of the principal Hamiltonian $h_0=-\\sum_{i=1}^{n-1}e_i$ in the full Temperley–Lieb algebra $\\mathrm{TL}_n(0)$. The conjecture asserts\n\n$$\\ell^{(n)}_{0,0}=\\frac{3^{\\lfloor(n+1)/2\\rfloor}+(-1)^n3^{\\lfloor(n-1)/2\\rfloor}}{2}.$$",
+          "title": "Poncini–Rasmussen Conjecture B.1 on the zero-fugacity Temperley–Lieb Hamiltonian degree",
+          "value": "The minimal-polynomial degree counts the linearly independent powers of the principal Hamiltonian before the first polynomial relation. It determines the number of coefficients needed to express an element of $\\mathbb C[h_0]$, including a transfer operator whenever it belongs to this subalgebra."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 2$，令 $\\ell^{(n)}_{0,0}$ 为完整 Temperley–Lieb 代数 $\\mathrm{TL}_n(0)$ 中主哈密顿量 $h_0=-\\sum_{i=1}^{n-1}e_i$ 在 $\\mathbb C$ 上的最小多项式次数。猜想断言\n\n$$\\ell^{(n)}_{0,0}=\\frac{3^{\\lfloor(n+1)/2\\rfloor}+(-1)^n3^{\\lfloor(n-1)/2\\rfloor}}{2}.$$",
+          "title": "Poncini–Rasmussen 猜想 B.1：零环逸度 Temperley–Lieb 主哈密顿量的最小多项式次数",
+          "value": "最小多项式的次数等于首个多项式关系出现前主哈密顿量的线性无关幂数。它决定了表示子代数 $\\mathbb C[h_0]$ 中的元素所需的系数个数，包括属于该子代数的转移算子。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Xavier Poncini",
+          "Jørgen Rasmussen"
+        ],
+        "locator": "Appendix B.1, Conjecture B.1, equation (B.13), p. 37. See §4.1, (4.5)–(4.8), (4.69) and (4.77) for the algebra, Hamiltonian and degree.",
+        "path": "README.md",
+        "prior_credit": "Poncini and Rasmussen report the cases n=2 through 7 in the cited preprint. TrureTuring registers a later refutation of the universal conjecture. Its pinned diagram-algebra certificate gives an upper bound of 57 at n=9, where the formula gives 81.",
+        "revision": "d200c95b85be66ccbca3b01d8ff59e7ef2b38368",
+        "sha256": "56dab1b3f9103161fa64a35be08106091732cdd8f6c59c74006c02ecf2b3dfe3"
+      },
+      "state": "preparing",
+      "target_digest": "9f0d5ba4e681c64c5e3a1a7b6368ae074ecc1c35c1e0f7a795b18075cf264a9f"
+    }
+  }
 }
